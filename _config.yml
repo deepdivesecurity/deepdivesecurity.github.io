@@ -1,0 +1,37 @@
+# Site Metadata
+title: "DeepDiveSecurity Blog"
+description: ""
+author:
+  name: "DeepDiveSecurity"
+  email: "165413290+deepdivesecurity@users.noreply.github.com"
+
+# URL & Routing (Crucial for GitHub Pages)
+domain: "deepdivesecurity.ca"
+url: "https://deepdivesecurity.ca"
+baseurl: ""
+
+# Theme Selection (Pick one)
+theme: minima                     # For natively supported GitHub Pages themes
+# remote_theme: pages-themes/tactile@v0.2.0 # For any public GitHub-hosted theme
+
+# Build & Plugins
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  #- jekyll-remote-theme
+
+readme_index:
+  enabled: false
+
+exclude:
+  - mise.toml
+  - "*.toml"
+  - CHANGELOG.md
+  - README.md
+  - scripts/
+  - tests/
+  - Gemfile
+  - Gemfile.lock
