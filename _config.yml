@@ -35,3 +35,4 @@ exclude:
   - tests/
   - Gemfile
   - Gemfile.lock
+  - vendor/
