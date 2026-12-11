@@ -6,9 +6,8 @@ author:
   email: "165413290+deepdivesecurity@users.noreply.github.com"
 
 # URL & Routing (Crucial for GitHub Pages)
-domain: "deepdivesecurity.ca"
 url: "https://deepdivesecurity.ca"
-baseurl: ""
+baseurl: "deepdivesecurity.ca"
 
 # Theme Selection (Pick one)
 theme: minima                     # For natively supported GitHub Pages themes
