@@ -17,7 +17,8 @@
 </div>
 
 <!-- BADGES -->
-[![CI](https://github.com/deepdivesecurity/deepdivesecurity.github.io/actions/workflows/ci.yml/badge.svg)](https://github.com/deepdivesecurity/{REPO}/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/deepdivesecurity/deepdivesecurity.github.io/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/deepdivesecurity/deepdivesecurity.github.io/actions/workflows/github-code-scanning/codeql)
+[![Deploy Jekyll site to Pages](https://github.com/deepdivesecurity/deepdivesecurity.github.io/actions/workflows/jekyll.yml/badge.svg)](https://github.com/deepdivesecurity/deepdivesecurity.github.io/actions/workflows/jekyll.yml)
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project
