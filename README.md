@@ -46,14 +46,14 @@ This is a GitHub pages based static website hosting tech & security blog content
    ```
 
 3. Install ruby
-  ```sh
-  mise install
-  ```
+    ```sh
+    mise install
+    ```
 
 4. Install pre-commit hooks
-  ```sh
-  pre-commit install
-  ```
+    ```sh
+    pre-commit install
+    ```
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
