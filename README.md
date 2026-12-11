@@ -31,7 +31,8 @@ This is a GitHub pages based static website hosting tech & security blog content
 ## Getting Started
 
 ### Prerequisites
-- N/A
+- Mise
+- Pre-commit
 
 ### Installation
 1. Clone the repo
@@ -44,10 +45,24 @@ This is a GitHub pages based static website hosting tech & security blog content
    cd deepdivesecurity.github.io
    ```
 
+3. Install ruby
+  ```sh
+  mise install
+  ```
+
+4. Install pre-commit hooks
+  ```sh
+  pre-commit install
+  ```
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Usage
-- TBD
+
+### Running Locally
+```sh
+bundle exec jekyll serve --livereload --baseurl=""
+```
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
