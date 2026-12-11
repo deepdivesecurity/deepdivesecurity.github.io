@@ -31,8 +31,8 @@ This is a GitHub pages based static website hosting tech & security blog content
 ## Getting Started
 
 ### Prerequisites
-- Mise
-- Pre-commit
+- [Mise](https://mise.jdx.dev/installing-mise.html)
+- [Pre-commit](https://pre-commit.com/#install)
 
 ### Installation
 1. Clone the repo
@@ -73,7 +73,7 @@ See the [open issues](https://github.com/deepdivesecurity/deepdivesecurity.githu
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Additional Documentation/References
-- N/A
+GitHub. (n.d.). Creating a GitHub Pages site with Jekyll. https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/creating-a-github-pages-site-with-jekyll.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
